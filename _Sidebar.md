@@ -1,0 +1,28 @@
+# DOC EN/FR
+## EN
+### 1. [Introduction](https://github.com/AmauriC/tarteaucitron.js/wiki)
+### 2. [Set up](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-GitHub-EN)
+* [Set up with github](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-GitHub-EN)
+* [Set up with a CDN](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-CDN-EN)
+* [Set up with npm](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-npm-EN)
+### 3. [Initialization](https://github.com/AmauriC/tarteaucitron.js/wiki/Initialization-EN)
+### 4. [Adding an integrated service](https://github.com/AmauriC/tarteaucitron.js/wiki/Adding-integrated-service-EN)
+### 5. [Custom service](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-init-EN)
+* [Initialization](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-init-EN)
+* [Function - cookies allowed](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-allow-EN)
+* [Function - cookies refused](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-deny-EN)
+* [User object](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-user-EN)
+***
+## FR
+### 1. [Introduction](https://github.com/AmauriC/tarteaucitron.js/wiki/Home-FR)
+### 2. [Installation](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-GitHub-FR)
+* [Installation avec github](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-GitHub-FR)
+* [Installation avec un CDN](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-CDN-FR)
+* [Installation avec npm](https://github.com/AmauriC/tarteaucitron.js/wiki/Set-up-npm-FR)
+### 3. [Initialisation](https://github.com/AmauriC/tarteaucitron.js/wiki/Initialization-FR)
+### 4. [Ajout d'un service intégré](https://github.com/AmauriC/tarteaucitron.js/wiki/Adding-integrated-service-FR)
+### 5. [Service personnalisé](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-init-FR)
+* [Initialisation](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-init-FR)
+* [Fonction - cookies autorisé](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-allow-FR)
+* [Fonction - cookies refusé](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-deny-FR)
+* [L'objet user](https://github.com/AmauriC/tarteaucitron.js/wiki/Custom-service-user-FR)
