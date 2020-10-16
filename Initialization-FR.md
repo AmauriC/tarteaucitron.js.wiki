@@ -1,6 +1,6 @@
 # Initialisation
 
-Maintenant que tarteaucitron est installer, il va falloir l'initialiser afin de pouvoir l'utiliser.
+Maintenant que tarteaucitron est installé, il va falloir l'initialiser afin de pouvoir l'utiliser.
 
 Pour ce faire, crée un nouveau fichier js (tarteaucitronInit.js pour l'exemple) et appelé le juste après le fichiers tarteaucitron.js :
 
@@ -15,7 +15,7 @@ Et si vous avez utilisez le CDN :
 <script type="text/javascript" src="/assets/js/tarteaucitronInit.js"></script>
 ```
 
-L'initialisation se feras dans le nouveau fichier qui vient d'être crée, pour sa, copier/coller le code suivant : 
+L'initialisation se fera dans le nouveau fichier qui vient d'être créé, pour cela, copier/coller le code suivant : 
 ```
 tarteaucitron.init({
     "privacyUrl": "", /* URL de la politique de confidentialité */
@@ -47,7 +47,7 @@ tarteaucitron.init({
 
 Et voilà, tarteaucitron est initialisé !
 
-Si vous ne voyez aucune interface sur votre site c'est normale, par défaut tarteaucitron ne s'affiche pas si on ne lui indique aucun service à gérer.
+Si vous ne voyez aucune interface sur votre site c'est normal, par défaut tarteaucitron ne s'affiche pas si on ne lui indique aucun service à gérer.
 
 
 ***
