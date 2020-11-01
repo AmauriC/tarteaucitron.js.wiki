@@ -59,7 +59,7 @@ From there, two solutions are available to you :
 
 First, create the js file in which you want to place the code that uses the API (for the example it will be "useapi.js").
 
-I prefer to warn you, give up simply calling your file in the html like this:I prefer to warn you, give up simply calling your file in the html like this :
+**⚠️ You shouldn't call your file directly in your html file like this:**
 
 ```<script type="text/javascript" src="/assets/js/useapi.js"></script>```
 
