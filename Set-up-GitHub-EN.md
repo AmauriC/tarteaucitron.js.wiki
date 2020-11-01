@@ -53,7 +53,7 @@ the services already integrated: https://tarteaucitron.io/fr/install/
 
 These pre-registered services are present in tarteaucitron.services.js, in order to lighten the code you can therefore delete the services that you do not use ;)
 
-### Chemin de tarteaucitron.js-1.5
+### Path to tarteaucitron.js-1.5
 
 By default, the tarteaucitron.js file looks for additional files (css, lang, advertising.js, ...) in its current folder, if you want to move the tarteaucitron.js file to another folder or if for any other reason you get the error:
 ```
