@@ -17,7 +17,7 @@ tarteaucitron.services.mycustomservice = {
   },
   "fallback": function () {
     "use strict";
-    // Quand l'utilisateur refuse les cookies ou qu'il ne les a pas encore accpeté
+    // Quand l'utilisateur refuse les cookies ou qu'il ne les a pas encore accepté
   }
 };
 
