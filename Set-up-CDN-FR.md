@@ -2,7 +2,7 @@
 
 Afin d'installer tarteaucitron la première étape et de récupérer le lien du CDN
 
-Pour sa, suivez [ce lien ](https://www.jsdelivr.com/package/gh/AmauriC/tarteaucitron.js) ou alors depuis le [site officiel](https://tarteaucitron.io/) suivez le chemin suivant : Guide d'installation -> Installation manuelle gratuite -> npm -> jsDelivr
+Pour ça, suivez [ce lien ](https://www.jsdelivr.com/package/gh/AmauriC/tarteaucitron.js) ou alors depuis le [site officiel](https://tarteaucitron.io/) suivez le chemin suivant : Guide d'installation -> Installation manuelle gratuite -> npm -> jsDelivr
 
 Cliquer sur "SHOW & CONFIGURE ALL LINKS" et copier le lien généré sous "JavaScript"
 
