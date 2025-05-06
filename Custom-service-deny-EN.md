@@ -13,7 +13,7 @@ This function has several uses, such as, for example, modifying the HTML to remo
 
 > But in this case it is basic js, we will rather focus on the possibilities offered by tarteaucitron.
 
-Dans le cas où l'utilisateur se trouve sur une page qui nécessite un script qu'il a choisi de bloquer, tarteaucitron.fallback () permet de lui suggérer facilement d'activer le script afin d'utiliser les services du site.
+In the case where the user is on a page that requires a script that he has chosen to block, `tarteaucitron.fallback ()` makes it easy to suggest that he activate the script in order to use the site's services.
 
 ## tarteaucitron.fallback()
 
